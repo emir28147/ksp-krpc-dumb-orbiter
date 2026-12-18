@@ -1,7 +1,7 @@
 # ksp-krpc-dumb-orbiter
 
 This is a basic orbiter program designed for a modified z-map satellite launch kit stock rocket.
-You can find all the files needed to run this program yourself in the ksp-krpc-dumb-orbitter-1.0.0 folder.
+You can find all the files needed to run this program yourself in the ksp-krpc-dumb-orbitter folder.
 
 Since this is my first krpc program, I intentionally didn't bother adding much of a failsafe systems try except blocks etc.
 
