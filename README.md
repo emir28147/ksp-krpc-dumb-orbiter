@@ -1,5 +1,13 @@
-# ksp-dumb-orbiter
+# ksp-krpc-dumb-orbiter
 
-[![The Full Automated Flight Demo](https://github.com/user-attachments/assets/70d013a6-fce4-4ddd-99c5-b633abbfeccf)](https://youtu.be/DrkJ3MDwv6c)
+This is a basic orbiter program designed for a modified z-map satellite launch kit stock rocket.
+You can find all the files needed to run this program yourself in the ksp-krpc-dumb-orbitter-1.0.0 folder.
 
+Since this is my first krpc program, I intentionally didn't bother adding much of a failsafe systems try except blocks etc.
 
+### Here's a simple video showing how the system works in action.
+
+[![The Full Automated Flight Demo](readmefiles/previewsmall.png)](https://youtu.be/DrkJ3MDwv6c)
+
+## Note:
+there are small differences like the changed probe core and removal of the modded cameras in the published .craft file to make it work in vanilla ksp.
