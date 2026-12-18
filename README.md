@@ -10,4 +10,4 @@ Since this is my first krpc program, I intentionally didn't bother adding much o
 [![The Full Automated Flight Demo](readmefiles/previewsmall.png)](https://youtu.be/DrkJ3MDwv6c)
 
 ## Note:
-there are small differences like the changed probe core and removal of the modded cameras in the published .craft file to make it work in vanilla ksp.
+there are small differences between video and the .craft file like the changed probe core and removal of the modded cameras to make it work in vanilla ksp.
