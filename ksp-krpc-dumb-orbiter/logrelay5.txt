@@ -1,0 +1,30 @@
+stage:5 | AGL:6.748037472832948m | ASL:79.13371495390311m | ΔV total:2379.466796875 | ΔV stage:0.0 | ΔV next stage:1117.733154296875 | 
+
+sas False
+
+Launch in 5 seconds
+Launch in 4 seconds
+Launch in 3 seconds
+Launch in 2 seconds
+Launch in 1 seconds
+Launch in 0 seconds
+main engine engaged
+SRB's engaged
+Liftoff!!! (probably)
+roll program engaged
+SRB's out
+MECO waiting for the apoapsis burn
+starting the apoapsis burn
+end of the apoapsis burn | thr 0.6000000238418579
+AP disabled
+SAS enabled: True | SASMode.stability_assist
+fairings deployed
+antennas deployed
+solar arrays active
+SAS enabled: True | SASMode.prograde
+orbit burn program engaged
+orbit burn program disengaged
+SASMode : SASMode.anti_radial
+motor: False
+T+ 488.8s | APO: 101731.6m | PERI: 101340.1m | DIFF: 391.6m | ECC: 0.00028 | INCL: 0.14° | PERIOD: 32.7m | REM ΔV: 133.1m/s (Stg 0: 133.1m/s)
+end of the program
